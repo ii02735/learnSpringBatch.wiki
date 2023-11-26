@@ -91,7 +91,7 @@ Une tâche en blocs est un **type d'étape** qui permet de décomposer une tâch
 
 Cette tâche possède le concept de **Item** : il s'agit d'une donnée lue, ou écrite dans une source de données.
 
-Ainsi ce type d'étape contient **des implémentations** de : 
+Ainsi POUR UNE SEULE de ce type d'étape, on a **une implémentation** pour : 
 
 - *ItemReader*
 - *ItemProcessor* (optionnel)
