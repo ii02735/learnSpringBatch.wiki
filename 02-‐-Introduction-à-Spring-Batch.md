@@ -84,3 +84,29 @@ L'exemple de job ci-dessus (*générer un rapport de vente*), pourrait avoir des
 - La collecte de données est une Tasklet
 - La génération de rapport est une autre Tasklet
 - Et enfin, l'envoi d'e-mail est une autre Tasklet
+
+#### En blocs (Étape chunk-based)
+
+Une tâche en blocs est un **type d'étape** qui permet de décomposer une tâche en **plusieurs blocs** : cela est surtout intéressant lorsqu'il faut traiter un gros jeu de données.
+
+Cette tâche possède le concept de **Item** : il s'agit d'une donnée lue, ou écrite dans une source de données.
+
+Ainsi ce type d'étape contient **des implémentations** de : 
+
+- *ItemReader*
+- *ItemProcessor* (optionnel)
+- *ItemWriter*
+
+![image](https://github.com/ii02735/learnSpringBatch/assets/33719388/70fff640-2318-4b4c-9d7a-d5e441fb7025)
+
+Chaque implémentation sera invoquée par **bloc de donnée**.
+
+Voici un exemple : 
+
+![image](https://github.com/ii02735/learnSpringBatch/assets/33719388/4a6a432f-9d0e-47c4-b32e-052302211e92)
+
+L'importation des produits va se faire par **bloc / lot** : pour chaque lot, on aura l'exécution du Reader, du Processor et du Writer.
+
+**Différence avec la Tasklet** : dans une Tasklet, la lecture, le traitement et l'écriture se ferait en **3 étapes de type Tasklet**.
+Tandis qu'en chunk-based, cela se fait **en une seule étape**.
+
