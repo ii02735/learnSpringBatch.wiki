@@ -38,3 +38,10 @@ Chaque Reader implémente l'interface *ItemReader*, et chaque Writer implémente
 ![image](https://github.com/ii02735/learnSpringBatch/assets/33719388/f8aba472-31f7-42a4-90de-eb2202fe4626)
 
 Il existe une **3ème intereface**, **ItemProcessor** : qui va contenir la **logique de traitement**.
+
+- **Gestion des transactions**, utile lorsqu'on écrit dans **des bases de données relationnelles (= ACID)**
+
+Exemple :  
+
+On bénéficie d'un très gros **fichier XML**, et l'on souhaite le traiter pour ensuite y écrire dans une base de données.
+Plutôt que de le traiter en une **seule fois**, on peut demander de faire un traitement par **lot / chunk** pour veiller à la **cohérence des données à l'insertion dans la base**.
