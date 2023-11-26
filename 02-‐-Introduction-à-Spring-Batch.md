@@ -45,3 +45,5 @@ Exemple :
 
 On bénéficie d'un très gros **fichier XML**, et l'on souhaite le traiter pour ensuite y écrire dans une base de données.
 Plutôt que de le traiter en une **seule fois**, on peut demander de faire un traitement par **lot / chunk** pour veiller à la **cohérence des données à l'insertion dans la base**.
+
+Si quelque chose se passe mal dans **l'écriture d'un chunk**, il n'est pas **commit**, car il s'agit d'une **transaction**.
