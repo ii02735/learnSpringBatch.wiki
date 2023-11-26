@@ -110,3 +110,16 @@ L'importation des produits va se faire par **bloc / lot** : pour chaque lot, on 
 **Différence avec la Tasklet** : dans une Tasklet, la lecture, le traitement et l'écriture se ferait en **3 étapes de type Tasklet**.
 Tandis qu'en chunk-based, cela se fait **en une seule étape**.
 
+### JobLauncher
+
+Un **JobLauncher** (ou *exécution de Job*) permet de **démarrer un Job**.
+
+Cela peut se faire de différentes manières : 
+
+- Via un **planificateur / *scheduler***
+- Via un **endpoint d'API**
+- Via des fonctionnalités de **SpringBoot** (comme une ligne de commande)
+
+### JobRepository
+
+Un **JobRepository** a pour responsabilité de stocker **des métadonnées d'un Job** en **base de données** (un peu comme **Doctrine** en PHP, qui doit inscrire ses migrations en base)
