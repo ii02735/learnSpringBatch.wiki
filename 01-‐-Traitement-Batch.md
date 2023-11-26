@@ -4,7 +4,7 @@
 
 - La donnée est de nature finie
 
-- Ce traitement consiste à **lire un jeu de données fini**, et **traite chaque jeu de données**
+- Ce traitement consiste à **lire un jeu de données fini**, **traite chaque jeu de données**, et ensuite **écrire le résultat de ce traitement**.
 
 ## Conditions d'une application Batch
 
