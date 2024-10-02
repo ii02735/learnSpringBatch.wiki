@@ -40,3 +40,16 @@ Supposons qu'un Job doit se lancer le 1 décembre :
 Dans un cas nominal, le nombre d'instances de StepExecution sera égal au nombre de Steps configurés (sauf en cas d'échec bien sûr).
 
 **À chaque étape de flux d'exécution**, les métadonnées seront mis à jour dans la base de données.
+
+### 5. JobRepository
+
+Toute exécution doit être sauvegardée quelque part.
+
+*JobRepository* est le **mécanisme de persistence**, il fournit des opérations CRUD pour : 
+
+- Le JobLauncher
+- Le Job
+- La Step
+
+En utilisant l'annotation `@EnableBatchProcessing`, ce repository est automatiquement configuré.
+
